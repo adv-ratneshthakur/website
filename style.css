@@ -1,0 +1,195 @@
+/* ==============================
+   Ved Legal & Associates Styles
+   ============================== */
+
+/* Import Google Font (Inter - clean, official) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Base */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  color: #212529;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #dee2e6;
+}
+.navbar-brand h2 {
+  font-weight: 700;
+  color: #212529;
+  
+}
+.nav-link {
+  font-weight: 500;
+  color: #212529;
+  transition: color 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #c49a5b; /* gold accent */
+}
+
+.brand-title {
+  font-size: 2rem; /* ~32px */
+  font-weight: 700;
+}
+
+
+
+/* Intro Section */
+.introContainer {
+  background: #f8f9fa;
+}
+.introContainer h1 {
+  font-weight: 700;
+  color: #212529;
+}
+.introContainer p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Counters */
+.counter h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #c49a5b;
+}
+.counter p {
+  font-size: 1rem;
+  color: #6c757d;
+}
+
+/* Cards */
+.card-cover {
+  background-size: cover;
+  background-position: center;
+  min-height: 260px;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-cover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.card-cover h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+}
+
+/* About Section */
+.intro {
+  background: #ffffff;
+}
+.intro h1 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.intro p {
+  font-size: 1rem;
+  color: #444;
+}
+.intro .span {
+  color: #c49a5b;
+  font-weight: bold;
+}
+
+/* Contact Section */
+.contact-section {
+  background-color: #f8f9fa;
+}
+.contact-form,
+.contact-info {
+  border: 1px solid #e0e0e0;
+}
+.contact-form label {
+  font-weight: 600;
+  color: #333;
+}
+.contact-info h5 {
+  font-weight: 700;
+  color: #212529;
+}
+.contact-info p {
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+.btn-custom {
+  background-color: #212529;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 0.5rem 1.5rem;
+  transition: 0.3s;
+}
+.btn-custom:hover {
+  background-color: #c49a5b;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1, h2, h3 {
+    font-size: 1.25rem;
+  }
+  #introh1 {
+    font-size: 1.5rem;
+  }
+  .show-cases {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .counter h2 {
+    font-size: 1.5rem;
+  }
+}
+
+
+
+/* imge corousel */
+
+
+/* footer */
+/* Footer base */
+.footer {
+  background-color: #212529;
+  color: #f8f9fa;
+  font-size: 2rem;
+}
+
+/* Footer text */
+.footer p {
+  font-size: 2rem;  /* increase text size */
+  margin: 0;
+}
+
+/* Footer icons */
+.footer-social i {
+  font-size: 3rem !important;   /* force larger size */
+  color: #adb5bd !important;
+}
+
+
+.footer-social i:hover {
+  color: #c49a5b; /* gold hover */
+}
+
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .footer p {
+    margin-bottom: 10px; /* spacing between text and icons on mobile */
+  }
+}
+
+
+
